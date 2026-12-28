@@ -1,16 +1,14 @@
-# Customer Segmentation Using Machine Learning
+<h1 align="center">Customer Segmentation Using Machine Learning</h1>
+
+<h3 align="center">Customer Segmentation | K-Means Clustering | RFM Analysis | Python</h3>
 
 <p align="center">
-  <b>Customer Segmentation | K-Means Clustering | RFM Analysis | Python</b>
-</p>
-
-<p align="center">
-  A Machine Learning project that analyzes customer behavior, identifies customer segments, and evaluates customer loyalty using clustering techniques.
+  A Machine Learning project that analyzes customer behavior, identifies meaningful customer segments, and evaluates customer loyalty using clustering techniques.
 </p>
 
 ---
 
-## About The Project
+## About the Project
 
 Customer Segmentation is the process of dividing customers into different groups based on their characteristics, spending patterns, and purchasing behavior.
 
@@ -19,18 +17,19 @@ This project implements two major approaches:
 1. **Mall Customer Segmentation:** Identifies customer groups based on gender, age, annual income, and spending score using K-Means clustering.
 2. **Customer Loyalty Analysis:** Uses RFM (Recency, Frequency, Monetary) analysis to understand purchasing behavior and classify customers into different loyalty categories.
 
-The project demonstrates how Machine Learning and Data Analysis can help businesses understand customers and make better marketing decisions.
+The project demonstrates how Machine Learning and Data Analysis can help businesses understand their customers, identify purchasing patterns, and make better marketing decisions.
 
 ## Project Objectives
 
 - Analyze customer purchasing behavior.
 - Identify meaningful customer segments.
-- Apply unsupervised machine learning techniques.
+- Apply unsupervised Machine Learning techniques.
 - Understand customer loyalty using RFM analysis.
 - Visualize customer groups and their characteristics.
+- Evaluate clustering performance.
 - Generate useful insights from customer data.
 
-## Features
+## Key Features
 
 - Customer data preprocessing and cleaning.
 - Exploratory Data Analysis (EDA).
@@ -51,44 +50,48 @@ The project demonstrates how Machine Learning and Data Analysis can help busines
 | NumPy | Numerical computations |
 | Matplotlib | Data visualization |
 | Seaborn | Statistical visualization |
-| Scikit-learn | Machine learning |
+| Scikit-learn | Machine Learning algorithms |
 | Jupyter Notebook | Data analysis and experimentation |
 
 ## Algorithms and Techniques
 
 ### 1. K-Means Clustering
 
-K-Means is an unsupervised machine learning algorithm used to divide customers into groups based on similarities in their characteristics.
+K-Means is an unsupervised Machine Learning algorithm used to divide data into groups based on similarities between data points.
 
-In this project, it is used to segment mall customers based on:
+In this project, K-Means is used to segment mall customers based on:
 
 - Gender
 - Age
 - Annual Income
 - Spending Score
 
-The silhouette score is used to evaluate different cluster counts.
+The algorithm groups customers into clusters with similar characteristics.
+
+The Silhouette Score is used to evaluate clustering quality and help select an appropriate number of clusters.
 
 ### 2. RFM Analysis
 
-RFM analysis evaluates customers using three important metrics:
+RFM analysis is a customer segmentation technique that evaluates purchasing behavior using three important metrics:
 
 - **Recency:** How recently a customer made a purchase.
 - **Frequency:** How frequently a customer makes purchases.
 - **Monetary:** How much money a customer spends.
 
-Based on RFM scores, customers are classified into loyalty categories:
+Based on RFM scores, customers are classified into different loyalty categories:
 
 - Platinum
 - Gold
 - Silver
 - Bronze
 
-K-Means clustering is also applied to scaled RFM features.
+K-Means clustering is also applied to scaled RFM features to identify customer groups based on purchasing behavior.
 
 ### 3. Principal Component Analysis (PCA)
 
-PCA is a dimensionality reduction technique used to transform data into fewer dimensions for visualization of customer clusters.
+PCA is a dimensionality reduction technique used to transform high-dimensional data into fewer dimensions while retaining important information.
+
+In this project, PCA is used to visualize customer clusters and understand the distribution of different customer segments.
 
 ## Datasets
 
@@ -96,8 +99,8 @@ This project uses two datasets:
 
 | Dataset | Description |
 |---|---|
-| Mall_Customers.csv | Contains customer demographics, annual income, and spending scores. |
-| RetailData.csv | Contains retail transaction information used for RFM analysis. |
+| `Mall_Customers.csv` | Contains customer demographics, annual income, and spending scores. |
+| `RetailData.csv` | Contains retail transaction information used for RFM analysis. |
 
 Both datasets are available in the `data/` directory.
 
@@ -134,6 +137,8 @@ Customer-Segmentation-Using-ML/
 
 ## Project Screenshots
 
+The following screenshots demonstrate the model comparison and customer segmentation analysis.
+
 ### Screenshot 1 – Model Comparison
 
 ![Model Comparison 1](./screenshots/model-comparison-1.webp)
@@ -147,6 +152,8 @@ Customer-Segmentation-Using-ML/
 ![Model Comparison 3](./screenshots/model-comparison-3.webp)
 
 ## Installation and Setup
+
+Follow these steps to run the project locally.
 
 ### Step 1: Clone the Repository
 
@@ -178,7 +185,7 @@ python mall_segmentation.py
 python rfm_loyalty.py
 ```
 
-## Output
+## Project Outputs
 
 The scripts generate analysis results and visualizations inside the `outputs/` directory.
 
@@ -196,7 +203,8 @@ Expected outputs include:
 - The project uses offline datasets.
 - It does not include a web-based application.
 - It does not use a database.
-- Neural-network-based prediction and customer churn prediction are not implemented in the current source code.
+- Neural-network-based prediction is not implemented in the current source code.
+- Customer churn prediction is not implemented in the current source code.
 
 ## Future Enhancements
 
@@ -206,16 +214,18 @@ Expected outputs include:
 - Implement customer churn prediction.
 - Deploy the project as a web application.
 - Add interactive data visualization.
+- Extend customer analysis using larger datasets.
 
 ## Learning Outcomes
 
 Through this project, I gained practical experience in:
 
 - Python programming.
-- Data preprocessing and exploratory data analysis.
-- Unsupervised machine learning.
+- Data preprocessing and Exploratory Data Analysis.
+- Unsupervised Machine Learning.
 - K-Means clustering.
 - RFM-based customer analysis.
+- Principal Component Analysis.
 - Data visualization.
 - Customer behavior analysis.
 - Evaluating clustering performance.
@@ -264,7 +274,7 @@ Graduation: 2026
 ---
 
 <p align="center">
-  <b>Thank you for visiting my project!</b>
+  <strong>Thank you for visiting my project!</strong>
 </p>
 
 <p align="center">
